@@ -1,4 +1,4 @@
-Welcome to the open-company-directory wiki!
+Welcome to the Open Company Directory wiki!
 
 _**# Welcome People to Join Hands**_
 
