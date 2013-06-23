@@ -40,4 +40,4 @@ https://support.google.com/drive/answer/37579?hl=en
 5. Go back to main folder
 6. Open index.html in any browser
 
-You are all set to see your new application running!!!!!
+You are all set and see your new application running!!!!!
