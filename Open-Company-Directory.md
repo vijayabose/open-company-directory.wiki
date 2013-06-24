@@ -24,7 +24,7 @@ https://support.google.com/drive/answer/37579?hl=en
  
     To
     
-    var key = '<your-key-from-google-spreadsheet>'
+    var key = "your-key-from-google-spreadsheet"
 
     How to get google spreadsheet key?
     
