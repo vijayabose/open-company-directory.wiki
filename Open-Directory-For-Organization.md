@@ -1,4 +1,4 @@
-Welcome to the OCD wiki!
+Welcome to the ODO wiki!
 
 _**# Welcome People to Join Hands**_
 
